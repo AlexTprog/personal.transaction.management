@@ -5,19 +5,19 @@
 **Generate a migration** (run from the solution root):
 
 ```bash
-dotnet ef migrations add <MigrationName>   --project personal.transaction.management.infrastructure   --startup-project personal.transaction.management.api   --output-dir Persistence/Migrations
+dotnet ef migrations add <MigrationName>   --project src/personal.transaction.management.infrastructure   --startup-project src/personal.transaction.management.api   --output-dir Persistence/Migrations
 ```
 
 **Apply migrations to the database:**
 
 ```bash
-dotnet ef database update   --project personal.transaction.management.infrastructure   --startup-project personal.transaction.management.api
+dotnet ef database update   --project src/personal.transaction.management.infrastructure   --startup-project src/personal.transaction.management.api
 ```
 
 **Revert the last migration:**
 
 ```bash
-dotnet ef migrations remove   --project personal.transaction.management.infrastructure   --startup-project personal.transaction.management.api
+dotnet ef migrations remove   --project src/personal.transaction.management.infrastructure   --startup-project src/personal.transaction.management.api
 ```
 
 > `dotnet-ef` must be installed globally: `dotnet tool install --global dotnet-ef`

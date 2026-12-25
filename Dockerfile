@@ -1,19 +1,19 @@
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 
-COPY personal.transaction.management.domain/personal.transaction.management.domain.csproj \
-     personal.transaction.management.domain/
-COPY personal.transaction.management.application/personal.transaction.management.application.csproj \
-     personal.transaction.management.application/
-COPY personal.transaction.management.infrastructure/personal.transaction.management.infrastructure.csproj \
-     personal.transaction.management.infrastructure/
-COPY personal.transaction.management.api/personal.transaction.management.api.csproj \
-     personal.transaction.management.api/
+COPY src/personal.transaction.management.domain/personal.transaction.management.domain.csproj \
+     src/personal.transaction.management.domain/
+COPY src/personal.transaction.management.application/personal.transaction.management.application.csproj \
+     src/personal.transaction.management.application/
+COPY src/personal.transaction.management.infrastructure/personal.transaction.management.infrastructure.csproj \
+     src/personal.transaction.management.infrastructure/
+COPY src/personal.transaction.management.api/personal.transaction.management.api.csproj \
+     src/personal.transaction.management.api/
 
-RUN dotnet restore personal.transaction.management.api/personal.transaction.management.api.csproj
+RUN dotnet restore src/personal.transaction.management.api/personal.transaction.management.api.csproj
 
 COPY . .
-RUN dotnet publish personal.transaction.management.api/personal.transaction.management.api.csproj \
+RUN dotnet publish src/personal.transaction.management.api/personal.transaction.management.api.csproj \
      -c Release \
      -o /app/publish \
      --no-restore

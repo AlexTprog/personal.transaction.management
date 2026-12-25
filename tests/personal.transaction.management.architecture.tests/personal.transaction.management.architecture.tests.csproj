@@ -26,10 +26,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\personal.transaction.management.domain\personal.transaction.management.domain.csproj" />
-    <ProjectReference Include="..\personal.transaction.management.application\personal.transaction.management.application.csproj" />
-    <ProjectReference Include="..\personal.transaction.management.infrastructure\personal.transaction.management.infrastructure.csproj" />
-    <ProjectReference Include="..\personal.transaction.management.api\personal.transaction.management.api.csproj" />
+    <ProjectReference Include="..\..\src\personal.transaction.management.domain\personal.transaction.management.domain.csproj" />
+    <ProjectReference Include="..\..\src\personal.transaction.management.application\personal.transaction.management.application.csproj" />
+    <ProjectReference Include="..\..\src\personal.transaction.management.infrastructure\personal.transaction.management.infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\personal.transaction.management.api\personal.transaction.management.api.csproj" />
   </ItemGroup>
 
 </Project>
