@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 COPY src/personal.transaction.management.domain/personal.transaction.management.domain.csproj \
@@ -18,7 +18,7 @@ RUN dotnet publish src/personal.transaction.management.api/personal.transaction.
      -o /app/publish \
      --no-restore
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS final
 WORKDIR /app
 
 COPY --from=build /app/publish .
