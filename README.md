@@ -45,10 +45,6 @@ Deliberately out of scope for this version. Each item is a candidate, not a comm
 | **Audit log endpoint** | `GET /api/audit-log` backed by the `CreatedBy/ModifiedBy` fields that already exist on every entity. | A query and a paginated response model. |
 | **Multi-currency reports** | `ExchangeRate` is already stored on transfers. Normalizing all amounts to a base currency enables cross-account reports. | A rate source and a rule for which rate applies to which date. |
 | **Webhook notifications** | Outbound events for budget thresholds. The outbox is the natural place to guarantee delivery with retry. | An outbound HTTP client, retry policy, and a first real consumer for the outbox (see ADR-003). |
-| **OpenTelemetry tracing** | Spans around the MediatR pipeline behaviors. | `ActivitySource` and an exporter. |
-
-Not planned: CSV/PDF export, rate limiting, recurring-transaction detection. Useful, but they do not add new architectural decisions to the project.
-
 
 # Architecture Decision Records
 
